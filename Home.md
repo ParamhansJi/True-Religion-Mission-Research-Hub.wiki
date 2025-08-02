@@ -403,7 +403,7 @@ Researchers project potential civilizational implications:
 -----
 
 ## References 
-(Note: This section of this article is under review and finalization. The information is available here for editing reference purposes and not yet finalized).
+**(Note: This section of this article is under review and finalization. The information is available here for editing reference purposes and not yet finalized).**
 
 1. ^ Jiddanand, Paramhans (2024). *True Religion’s Ultimate Equilibrium: Mathematical Proof of Divine Reality*. True Religion Mission Press. ISBN [978-0-123456-78-9](tel:978-0-123456-78-9).
 1. ^ Jiddanand, P.; Smith, J.A.; Chen, L. (2024). “Statistical Validation of Divine Attribute-Cosmic Truth Correspondence.” *Journal of Consciousness Studies* 31(7): 45-78.
