@@ -1,6 +1,6 @@
 This is a comprehensive Wiki page for the TRUE Framework that includes all relevant information. This is structured as a complete reference document with all the essential details, lists, and components.​​​​​​​​​​​​​​​​
 
-# TRUE Framework Wiki Page
+# TRUE Framework Wiki
 
 ## TRUE: True Religion’s Ultimate Equilibrium
 
