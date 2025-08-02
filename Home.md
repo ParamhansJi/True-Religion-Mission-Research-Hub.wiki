@@ -4,4 +4,6 @@ Welcome to the True-Religion-Mission-Research-Hub wiki!
 
 [True Religion’s Ultimate Equilibrium (TRUE)](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/True-Religion%E2%80%99s-Ultimate-Equilibrium-(TRUE))
 
-[TRUE: The Complete Theory of Everything” ‐ Comprehensive theoretical exposition]()
+[TRUE: The Complete Theory of Everything” ‐ Comprehensive theoretical exposition](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/%E2%80%9CTRUE:-The-Complete-Theory-of-Everything%E2%80%9D-%E2%80%90-Comprehensive-theoretical-exposition)
+
+[]()
