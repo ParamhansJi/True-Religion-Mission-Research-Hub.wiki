@@ -6,4 +6,4 @@ Welcome to the True-Religion-Mission-Research-Hub wiki!
 
 [TRUE: The Complete Theory of Everything” ‐ Comprehensive theoretical exposition](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/%E2%80%9CTRUE:-The-Complete-Theory-of-Everything%E2%80%9D-%E2%80%90-Comprehensive-theoretical-exposition)
 
-[Experimental Validations of TRUE Framework]()
+[Experimental Validations of TRUE Framework](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/Experimental-Validations-of-TRUE-Framework)
