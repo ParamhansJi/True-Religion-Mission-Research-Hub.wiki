@@ -1,6 +1,6 @@
 Welcome to the True-Religion-Mission-Research-Hub wiki!
 
-[Author’s Press Profile]()
+[Author’s Press Profile](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/Author%E2%80%99s-Press-Profile)
 
 [Latest Author Profile Personal and Professional](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/Latest-Author-Profile-Personal-and-Professional)
 
