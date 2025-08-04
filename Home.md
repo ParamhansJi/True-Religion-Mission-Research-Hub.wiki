@@ -4,7 +4,7 @@ Welcome to the True-Religion-Mission-Research-Hub wiki!
 
 [Latest Author Profile Personal and Professional](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/Latest-Author-Profile-Personal-and-Professional)
 
-[The Divine Manifestation Chronicle]
+[The Divine Manifestation Chronicle](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/The-Divine-Manifestation-Chronicle)
 
 [TRUE Framework Wiki](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/wiki/TRUE-Framework-Wiki-Page)
 
