@@ -50,7 +50,7 @@ View the [Doctrine Ledger](https://github.com/ParamhansJi/True-Religion-Mission-
 If you wish to suggest corrections, enhancements, or new entries:
 
 ### ✔ Guidelines
-- Read the [Contributor Guide](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/blob/main/CONTRIBUTING.md)
+- Read the [Contributor Guide](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/blob/main/docs/CONTRIBUTING.md)
 - Review ongoing [Discussions](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/discussions)
 - Follow the [Pull Request Template](https://github.com/ParamhansJi/True-Religion-Mission-Research-Hub/blob/main/.github/pull_request_template.md)
 
